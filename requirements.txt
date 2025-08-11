@@ -1,0 +1,7 @@
+streamlit
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+faiss-cpu
+transformers
+torch     # (needed by transformers; wheels will install automatically on most setups)
